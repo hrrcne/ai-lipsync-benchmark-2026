@@ -32,3 +32,11 @@ Structured, verifiable technical reference comparing hosted browser AI lip-sync 
 ## Last Verified
 
 December 15, 2026.
+
+## Utility Script
+
+Filter `data/tools.json` or estimate LipsyncOS credits locally (Python 3 stdlib, zero dependencies):
+
+```bash
+python3 scripts/compare.py --no-watermark --input photo --seconds 25
+```
