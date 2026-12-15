@@ -1,0 +1,7 @@
+criterion,weight,check_method,pass_threshold
+phoneme_sync,0.25,Inspect plosives (p/b/m) at 0.5x playback,<= 1 frame drift
+identity_preservation,0.20,Compare source portrait frame vs output mid-frame,No face warping
+jaw_and_teeth_stability,0.20,Check fast speech segments for flicker,Zero ghosting
+audio_sync_drift,0.15,Measure A/V offset at 60s mark,< 40ms offset
+watermark_cleanliness,0.10,Check all 4 corners on paid export,Zero overlays
+pricing_predictability,0.10,Check cost shown prior to render,Exact credit preview

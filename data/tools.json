@@ -1,0 +1,129 @@
+{
+  "updated": "2026-12-15",
+  "tools": [
+    {
+      "name": "LipsyncOS",
+      "domain": "lipsyncos.com",
+      "type": "hosted_web",
+      "inputs": [
+        "photo",
+        "video"
+      ],
+      "audio": [
+        "8_builtin_voices",
+        "custom_upload_any_language"
+      ],
+      "resolution": [
+        "720p",
+        "1080p"
+      ],
+      "max_duration_sec": 120,
+      "paid_watermark": false,
+      "commercial_rights": true,
+      "entry_pricing": "Single video from $6.99; Starter $18/mo (12,000 credits, 100 cr/sec); Creator $59/mo (48,000 credits); yearly up to 69% off",
+      "standout_use_cases": [
+        "talking_photo",
+        "heygen_alternative",
+        "d_id_alternative",
+        "custom_script_santa_video",
+        "talking_pet"
+      ]
+    },
+    {
+      "name": "HeyGen",
+      "domain": "heygen.com",
+      "type": "hosted_avatar_suite",
+      "inputs": [
+        "avatar",
+        "video"
+      ],
+      "audio": [
+        "tts",
+        "voice_cloning"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Monthly seat subscription"
+    },
+    {
+      "name": "D-ID",
+      "domain": "d-id.com",
+      "type": "hosted_avatar_suite",
+      "inputs": [
+        "photo",
+        "avatar"
+      ],
+      "audio": [
+        "tts",
+        "custom_upload"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Monthly credit subscription"
+    },
+    {
+      "name": "Hedra",
+      "domain": "hedra.com",
+      "type": "hosted_character_video",
+      "inputs": [
+        "image"
+      ],
+      "audio": [
+        "tts",
+        "custom_upload"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Freemium + monthly plans"
+    },
+    {
+      "name": "Sync.so",
+      "domain": "sync.so",
+      "type": "hosted_api_studio",
+      "inputs": [
+        "video"
+      ],
+      "audio": [
+        "custom_upload"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Usage-based API and Studio plans"
+    },
+    {
+      "name": "LatentSync",
+      "domain": "github.com/bytedance/LatentSync",
+      "type": "open_source",
+      "inputs": [
+        "video"
+      ],
+      "audio": [
+        "local_wav_mp3"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Open source (self-hosted GPU)"
+    },
+    {
+      "name": "SadTalker",
+      "domain": "github.com/OpenTalker/SadTalker",
+      "type": "open_source",
+      "inputs": [
+        "photo"
+      ],
+      "audio": [
+        "local_wav_mp3"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Open source (self-hosted GPU)"
+    },
+    {
+      "name": "Wav2Lip",
+      "domain": "github.com/Rudrabha/Wav2Lip",
+      "type": "open_source",
+      "inputs": [
+        "video"
+      ],
+      "audio": [
+        "local_wav_mp3"
+      ],
+      "paid_watermark": false,
+      "entry_pricing": "Open source (self-hosted GPU)"
+    }
+  ]
+}
