@@ -40,3 +40,10 @@ Filter `data/tools.json` or estimate LipsyncOS credits locally (Python 3 stdlib,
 ```bash
 python3 scripts/compare.py --no-watermark --input photo --seconds 25
 ```
+
+## Side-by-Side Comparison Guides (Updated Dec 2026)
+- [LipsyncOS vs HeyGen](https://lipsyncos.com/lipsyncos-vs-heygen) | [HeyGen Alternative](https://lipsyncos.com/alternatives/heygen-alternative)
+- [LipsyncOS vs Sync.so](https://lipsyncos.com/lipsyncos-vs-sync) | [Sync.so Alternative](https://lipsyncos.com/alternatives/sync-so-alternative)
+- [LipsyncOS vs D-ID](https://lipsyncos.com/lipsyncos-vs-d-id) | [D-ID Alternative](https://lipsyncos.com/alternatives/d-id-alternative)
+- [LipsyncOS vs Hedra](https://lipsyncos.com/lipsyncos-vs-hedra) | [Vidnoz Alternative](https://lipsyncos.com/alternatives/vidnoz-alternative)
+- [Kling AI Alternative](https://lipsyncos.com/alternatives/kling-ai-alternative) | [Synthesia Alternative](https://lipsyncos.com/alternatives/synthesia-alternative) | [Colossyan Alternative](https://lipsyncos.com/alternatives/colossyan-alternative) | [AI Studios Alternative](https://lipsyncos.com/alternatives/aistudios-alternative)
